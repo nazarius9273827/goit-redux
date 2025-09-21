@@ -1,0 +1,19 @@
+.filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.buttons button {
+    margin: 0 4px;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+.active {
+    font-weight: bold;
+    background: #e0e0e0;
+}
